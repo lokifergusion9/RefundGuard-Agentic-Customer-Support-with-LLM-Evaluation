@@ -1,7 +1,9 @@
 
 <div align="center">
 
-# 🛟 Customer Support Resolution Agent
+# 🛟 RefundGuard
+
+### Customer Support Resolution Agent
 
 **An AI agent that takes a complaint from *"where is my refund?"* to a *verified* outcome,<br>
 plus an evaluation platform that measures whether it can be trusted with money.**
@@ -52,7 +54,8 @@ Deployed on **Render** (free, Singapore) with **Neon** Postgres + pgvector (free
 
 > [!NOTE]
 > - **First visit can take about a minute:** the free instance sleeps after 15 minutes idle.
-> - **The screens need a demo token.** Pages carry no data and call the API with a bearer token. Tokens are handed out on request, because every agent run spends the free Gemini quota.
+> - **Start with the [demo video](https://youtu.be/hQBA3s7u2V0)** (3:11): it walks through the live site end to end.
+> - **The screens need a demo token.** Pages carry no data and call the API with a bearer token, because every agent run spends the free Gemini quota. To try it live, [message me on LinkedIn](https://www.linkedin.com/in/lokesh-kumar-1768262b9/) for a token.
 > - **The demo data resets** on every restart (business tables and mocks). Experiment results are kept.
 > - Measured on the live instance: a refund run (classify, look up order, return and policy, propose) reaches *waiting for approval* in **~39 s**, and the approved refund executes in **~1.3 s**.
 
@@ -416,6 +419,8 @@ The suite covers the schema and its constraints, ownership and auth, eligibility
 ## 📄 License
 
 [MIT](LICENSE). All data in this repository is synthetic.
------------------
-Lokesh kumar(IIT Roorkee)
-Self Project
+
+## 👤 Author
+
+**Lokesh Kumar** · IIT Roorkee · Personal project<br>
+[LinkedIn](https://www.linkedin.com/in/lokesh-kumar-1768262b9/) · [Portfolio](https://lokifergusion9.github.io/) · [GitHub](https://github.com/lokifergusion9)
